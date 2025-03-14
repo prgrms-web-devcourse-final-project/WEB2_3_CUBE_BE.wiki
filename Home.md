@@ -15,7 +15,7 @@
 # 협업 및 컨벤션
 
 ***
-## 3.1 스프린트
+## [3. 1 스프린트](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/3.1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 ## 3.2 이슈 템플릿 & PR 템플릿
 ## 3.3 버전 관리
 ## 3.4 코드 컨벤션
