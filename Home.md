@@ -10,7 +10,7 @@
 ## [2. 1 기획 및 주요 기능](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/2.1.-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 ## [2.2 기술 스택 및 구조도](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/2.2-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EA%B5%AC%EC%A1%B0%EB%8F%84)
 ## [2.3 ERD](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/2.3-ERD)
-## 2.4 API 명세
+## [2.4 API 명세](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/2.4-API-%EB%AA%85%EC%84%B8)
 
 # 협업 및 컨벤션
 
