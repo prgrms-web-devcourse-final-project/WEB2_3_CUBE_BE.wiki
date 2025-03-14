@@ -2,7 +2,6 @@
 
 ***
 
-## [1.1 팀명 및 팀원]
 ## [[1.1 팀명 및 팀원]](https://github.com/prgrms-web-devcourse-final-project/WEB2_3_CUBE_BE/wiki/1.1-%ED%8C%80%EB%AA%85-%EB%B0%8F%ED%8C%80%EC%9B%90)
 ## [1.2 팀 문화]
 
